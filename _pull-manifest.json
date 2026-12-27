@@ -1,0 +1,141 @@
+{
+  "remote": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/02-SAAS-BUSINESS-STARTER-KIT",
+  "files": [
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/02-SAAS-BUSINESS-STARTER-KIT/CHANGELOG.md",
+      "listed_size": 508,
+      "written_size": 508
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/02-SAAS-BUSINESS-STARTER-KIT/INSTALL.md",
+      "listed_size": 545,
+      "written_size": 545
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/02-SAAS-BUSINESS-STARTER-KIT/LICENSE.md",
+      "listed_size": 403,
+      "written_size": 403
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/02-SAAS-BUSINESS-STARTER-KIT/QUICKSTART.md",
+      "listed_size": 606,
+      "written_size": 606
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/02-SAAS-BUSINESS-STARTER-KIT/README.md",
+      "listed_size": 1500,
+      "written_size": 1500
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/02-SAAS-BUSINESS-STARTER-KIT/SECURITY.md",
+      "listed_size": 595,
+      "written_size": 595
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/02-SAAS-BUSINESS-STARTER-KIT/START-HERE.md",
+      "listed_size": 740,
+      "written_size": 740
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/02-SAAS-BUSINESS-STARTER-KIT/SUPPORT.md",
+      "listed_size": 662,
+      "written_size": 662
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/02-SAAS-BUSINESS-STARTER-KIT/VERSION",
+      "listed_size": 6,
+      "written_size": 6
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/02-SAAS-BUSINESS-STARTER-KIT/install.sh",
+      "listed_size": 662,
+      "written_size": 662
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/02-SAAS-BUSINESS-STARTER-KIT/migrations/001_initial.sql",
+      "listed_size": 223,
+      "written_size": 223
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/02-SAAS-BUSINESS-STARTER-KIT/requirements.txt",
+      "listed_size": 186,
+      "written_size": 186
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/02-SAAS-BUSINESS-STARTER-KIT/src/app.py",
+      "listed_size": 9511,
+      "written_size": 9511
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/02-SAAS-BUSINESS-STARTER-KIT/src/core/saas_engine.py",
+      "listed_size": 23984,
+      "written_size": 23984
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/02-SAAS-BUSINESS-STARTER-KIT/src/templates/base.html",
+      "listed_size": 3954,
+      "written_size": 3954
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/02-SAAS-BUSINESS-STARTER-KIT/src/templates/dashboard.html",
+      "listed_size": 1795,
+      "written_size": 1795
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/02-SAAS-BUSINESS-STARTER-KIT/src/templates/list.html",
+      "listed_size": 2699,
+      "written_size": 2699
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/02-SAAS-BUSINESS-STARTER-KIT/src/templates/login.html",
+      "listed_size": 851,
+      "written_size": 851
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/02-SAAS-BUSINESS-STARTER-KIT/src/templates/project_detail.html",
+      "listed_size": 4425,
+      "written_size": 4425
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/02-SAAS-BUSINESS-STARTER-KIT/src/templates/projects.html",
+      "listed_size": 2535,
+      "written_size": 2535
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/02-SAAS-BUSINESS-STARTER-KIT/src/templates/setup.html",
+      "listed_size": 1011,
+      "written_size": 1011
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/02-SAAS-BUSINESS-STARTER-KIT/src/templates/tenants.html",
+      "listed_size": 1047,
+      "written_size": 1047
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/02-SAAS-BUSINESS-STARTER-KIT/start.sh",
+      "listed_size": 800,
+      "written_size": 800
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/02-SAAS-BUSINESS-STARTER-KIT/status.sh",
+      "listed_size": 424,
+      "written_size": 424
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/02-SAAS-BUSINESS-STARTER-KIT/stop.sh",
+      "listed_size": 378,
+      "written_size": 378
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/02-SAAS-BUSINESS-STARTER-KIT/tests/test_saas_engine.py",
+      "listed_size": 9694,
+      "written_size": 9694
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/PRODUCTS/02-SAAS-BUSINESS-STARTER-KIT/uninstall.sh",
+      "listed_size": 411,
+      "written_size": 411
+    }
+  ],
+  "skipped": []
+}

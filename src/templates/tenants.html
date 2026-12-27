@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}Tenants{% endblock %}
+{% block content %}
+<div class="page-title">🏢 Tenants</div>
+{% if summary %}<div class="card" style="margin-bottom:1rem;font-size:.82rem">
+  <strong style="color:var(--text3)">Engine Summary:</strong>
+  Total: {{summary.get('total_tenants',0)}} &nbsp;|&nbsp; Active: {{summary.get('active_tenants',0)}} &nbsp;|&nbsp; MRR: ${{summary.get('mrr','0.00')}}
+</div>{% endif %}
+{% if tenants %}<table><thead><tr><th>Name</th><th>Email</th><th>Plan</th><th>Status</th><th>Created</th></tr></thead><tbody>
+{% for t in tenants %}<tr>
+  <td style="font-weight:600;color:var(--text)">{{t.name}}</td><td>{{t.email}}</td>
+  <td><span class="badge badge-blue">{{t.plan}}</span></td>
+  <td><span class="badge badge-green">{{t.status}}</span></td>
+  <td style="color:var(--text3)">{{t.created_at.strftime('%Y-%m-%d')}}</td>
+</tr>{% endfor %}</tbody></table>
+{% else %}<div class="card"><p style="color:var(--text3)">No tenants yet. Add tenants from a project.</p></div>{% endif %}
+{% endblock %}

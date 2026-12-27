@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block title %}Projects — SaaS Starter Kit{% endblock %}
+{% block content %}
+<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1.1rem">
+  <div class="page-title" style="margin:0">🏗 SaaS Projects</div>
+  <button class="btn btn-primary" onclick="document.getElementById('add-modal').classList.add('open')">+ New Project</button>
+</div>
+{% if projects %}<table><thead><tr><th>App Name</th><th>Description</th><th>Tier</th><th>Status</th><th>Files</th><th></th></tr></thead><tbody>
+{% for p in projects %}<tr>
+  <td style="font-weight:600;color:var(--text)">{{p.app_name}}</td>
+  <td style="color:var(--text3);max-width:200px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">{{p.description}}</td>
+  <td><span class="badge badge-blue">{{p.tier}}</span></td>
+  <td><span class="badge {{'badge-green' if p.status=='generated' else 'badge-yellow' if p.status=='error' else 'badge-gray'}}">{{p.status}}</span></td>
+  <td>{{p.file_count}}</td>
+  <td><a href="{{ url_for('main.project_detail', pid=p.id) }}" class="btn btn-secondary" style="font-size:.7rem;padding:.2rem .6rem">Open →</a></td>
+</tr>{% endfor %}</tbody></table>
+{% else %}<div class="card"><p style="color:var(--text3)">No projects yet.</p></div>{% endif %}
+
+<div class="modal-bg" id="add-modal" onclick="if(event.target===this)this.classList.remove('open')">
+<div class="modal"><div style="display:flex;justify-content:space-between;margin-bottom:1rem"><h3>New SaaS Project</h3><button onclick="document.getElementById('add-modal').classList.remove('open')" style="background:none;border:none;color:var(--text3);font-size:1.2rem;cursor:pointer">×</button></div>
+<form method="POST"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+<div class="field"><label>Application Name *</label><input name="app_name" required placeholder="e.g. TaskFlow Pro"></div>
+<div class="field"><label>Description</label><textarea name="description" placeholder="What does this SaaS do?"></textarea></div>
+<div class="field"><label>Tier</label><select name="tier"><option value="starter">Starter</option><option value="professional">Professional</option><option value="enterprise">Enterprise</option></select></div>
+<div class="field"><label>Billing</label><select name="billing"><option value="monthly">Monthly</option><option value="annual">Annual</option></select></div>
+<button type="submit" class="btn btn-primary" style="width:100%">Create Project</button>
+</form></div></div>
+{% endblock %}

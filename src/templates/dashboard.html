@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block title %}Dashboard — SaaS Starter Kit{% endblock %}
+{% block content %}
+<div class="page-title">🚀 SaaS Builder Dashboard</div>
+<div class="stat-grid">
+  <div class="stat-card"><div class="stat-val">{{projects}}</div><div class="stat-lbl">Projects</div></div>
+  <div class="stat-card"><div class="stat-val">{{generated}}</div><div class="stat-lbl">Generated</div></div>
+  <div class="stat-card"><div class="stat-val">{{tenants}}</div><div class="stat-lbl">Tenants</div></div>
+  <div class="stat-card"><div class="stat-val">${{mrr}}</div><div class="stat-lbl">Engine MRR</div></div>
+</div>
+<div class="card">
+  <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:.75rem">
+    <h2 style="font-size:.82rem;color:var(--text3);text-transform:uppercase;letter-spacing:.07em">Recent Projects</h2>
+    <a href="{{ url_for('main.projects') }}" class="btn btn-primary">+ New SaaS Project</a>
+  </div>
+  {% if recent %}<table><thead><tr><th>App Name</th><th>Tier</th><th>Status</th><th>Files</th><th></th></tr></thead><tbody>
+  {% for p in recent %}<tr>
+    <td style="font-weight:600;color:var(--text)">{{p.app_name}}</td>
+    <td><span class="badge badge-blue">{{p.tier}}</span></td>
+    <td><span class="badge {{'badge-green' if p.status=='generated' else 'badge-gray'}}">{{p.status}}</span></td>
+    <td>{{p.file_count}}</td>
+    <td><a href="{{ url_for('main.project_detail', pid=p.id) }}" class="btn btn-secondary" style="font-size:.7rem;padding:.2rem .6rem">View →</a></td>
+  </tr>{% endfor %}</tbody></table>
+  {% else %}<p style="color:var(--text3);font-size:.82rem">No projects yet. <a href="{{ url_for('main.projects') }}" style="color:var(--accent)">Create your first SaaS →</a></p>{% endif %}
+</div>
+{% endblock %}
